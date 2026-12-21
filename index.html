@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuickCalc</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:#e7eee9;font:16px system-ui;color:#f7faf8}
+main{width:min(94vw,354px);padding:22px;background:#182523;border-radius:28px;box-shadow:0 22px 54px #142f292e}
+header{font-weight:600;letter-spacing:.03em}
+header:before{content:"";display:inline-block;background:#bdf68c;width:10px;height:10px;border-radius:50%;margin-right:8px}
+small,output{display:block;text-align:right;font-variant-numeric:tabular-nums}
+small{margin-top:26px;height:22px;color:#b7ccc5}
+output{font-size:clamp(24px,7.7vw,29px);line-height:74px;overflow:auto;white-space:nowrap}
+output.short{font-size:48px}
+section{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+button{border:none;border-radius:18px;background:#30403d;color:inherit;font:500 22px system-ui;height:clamp(44px,9svh,66px);cursor:pointer;touch-action:manipulation}
+button:nth-child(4n),button:nth-child(-n+3){background:#415752;color:#d6ffc1}
+button:last-child{background:#bdf68c;color:#172920}
+button:hover{filter:brightness(1.16)}
+button:active{transform:scale(.94)}
+</style>
+<main>
+<header>QuickCalc</header>
+<small></small>
+<output class="short" aria-live="polite">0</output>
+<section aria-label="Calculator keypad"></section>
+</main>
+<script src="calc.js"></script>
+</html>
